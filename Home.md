@@ -39,4 +39,4 @@
 3. Создание противников и возможность их перемещения.
 4. Возможность улучшения и перемещения юнитов.
 
-![](https://cdn.discordapp.com/attachments/546048292639735811/824666919566311494/unknown.png)
+![](https://cdn.discordapp.com/attachments/546048292639735811/824668254357684284/Untitled_Diagram.png)
